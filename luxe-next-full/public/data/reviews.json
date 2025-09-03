@@ -1,0 +1,53 @@
+﻿[
+    {
+        "tags":  [
+                     "communication",
+                     "friendly",
+                     "great packaging",
+                     "item description",
+                     "quick shipper"
+                 ],
+        "rating":  5,
+        "name":  "John G.",
+        "approved":  true,
+        "text":  "Very pleased with the item. Packaged extremely well and in excellent condition."
+    },
+    {
+        "tags":  [
+                     "communication",
+                     "friendly",
+                     "item description",
+                     "quick shipper"
+                 ],
+        "rating":  5,
+        "name":  "Melissa M.",
+        "approved":  true,
+        "text":  "Communication was great and shipping was quick!"
+    },
+    {
+        "tags":  [
+                     "communication",
+                     "friendly",
+                     "great packaging",
+                     "item description",
+                     "quick shipper"
+                 ],
+        "rating":  5,
+        "name":  "Ace",
+        "approved":  true,
+        "text":  "Great seller. Friendly and fast shipping."
+    },
+    {
+        "tags":  [
+                     "communication",
+                     "friendly",
+                     "great packaging",
+                     "item description",
+                     "quick shipper"
+                 ],
+        "rating":  5,
+        "name":  "Moneyy M.",
+        "approved":  true,
+        "text":  "Friendly, great packaging, quick shipper."
+    }
+]
